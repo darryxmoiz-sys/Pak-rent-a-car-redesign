@@ -1,0 +1,8 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:smooth}
+body{background:#111217;color:#DFE5EB}
+:focus-visible{outline:2px solid #FF4D4F;outline-offset:3px}
+.noscroll{scrollbar-width:none}.noscroll::-webkit-scrollbar{display:none}
+details>summary{list-style:none}details>summary::-webkit-details-marker{display:none}
+details[open] .plus{transform:rotate(45deg)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}

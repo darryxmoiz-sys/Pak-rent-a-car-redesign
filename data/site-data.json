@@ -1,0 +1,821 @@
+{
+ "ADDRESS": "Sher Shah Rd, near Anmol Marriage Hall, Kot Khawaja Saeed, Lahore, 54000, Pakistan",
+ "BUSINESS": "PAK Rent A Car & Tours",
+ "EMAIL": "pakrentxacar@gmail.com",
+ "FAQS": {
+  "home": [
+   [
+    "Do your vehicles come with a driver?",
+    "Yes. All types of vehicles are available with a driver."
+   ],
+   [
+    "How do I book a vehicle?",
+    "Call or WhatsApp us any time, 24 hours a day. Tell us the vehicle, dates and route, and we confirm availability and the rate.",
+    "/contact",
+    "Contact us"
+   ],
+   [
+    "Do you run tours to the northern areas?",
+    "Yes. We go to Naran Kaghan, Swat Kalam, Gilgit, Hunza, Skardu, Kashmir and the northern areas all over Pakistan, as per-seat group tours or with a private vehicle.",
+    "/tours",
+    "See our tours"
+   ],
+   [
+    "Can I rent a car for a wedding?",
+    "Yes. We have day (12 pm to 5 pm) and night (6 pm to 10 pm) slots. You can rent just the car, even for an outstation wedding, or book a wedding package.",
+    "/weddings",
+    "See wedding cars"
+   ],
+   [
+    "What are your rates?",
+    "Rates are per day and differ by vehicle. They can change with your dates and route, so please call to confirm the rate.",
+    "/rates",
+    "See rates"
+   ]
+  ],
+  "tours": [
+   [
+    "What is a per-seat tour?",
+    "If you cannot afford a whole vehicle, you can join a group in our 19-seater Coaster and pay per seat. Hotel, food and meals, and transport are all included in the seat package."
+   ],
+   [
+    "Can I take a private vehicle on tour?",
+    "Yes. Take a full car, Hiace Grand Cabin, Coaster or any vehicle from our fleet for your family or group.",
+    "/fleet",
+    "Browse the fleet"
+   ],
+   [
+    "What does \"rent without fuel\" mean?",
+    "You rent only the vehicle. You pay for hotels, food and everything else yourself, and fuel is not included."
+   ],
+   [
+    "Do you offer couple tours and school trips?",
+    "Yes. A couple tour is a private trip for two people in a vehicle of your own. We also arrange group transport for school and university trips."
+   ],
+   [
+    "How much does a tour cost?",
+    "The price depends on the destination, number of days, group size and vehicle. Message us on WhatsApp with your plan and we will send you a quote."
+   ]
+  ],
+  "weddings": [
+   [
+    "What are your wedding timings?",
+    "We have two slots: day from 12 pm to 5 pm and night from 6 pm to 10 pm. Tell us which one you need when you book."
+   ],
+   [
+    "Can I rent only the car for my wedding?",
+    "Yes. You pay only for the car rental. This works for outstation weddings too."
+   ],
+   [
+    "How is the wedding package priced?",
+    "The price depends on the car you choose and the distance. Message or call us for a quote."
+   ],
+   [
+    "Which cars do you have for weddings?",
+    "Mercedes S Class, G Wagon, Range Rover, limousines, Land Cruiser, Prado, Mercedes C Class, Audi A6 and Honda Civic X, among others.",
+    "/fleet",
+    "See all vehicles"
+   ],
+   [
+    "How do I book a wedding car?",
+    "Send us your date, slot, venue and the car you like on WhatsApp or call us. We confirm availability and the rate with you.",
+    "/contact",
+    "Contact us"
+   ]
+  ],
+  "general": [
+   [
+    "Do your vehicles come with a driver?",
+    "Yes. All types of vehicles are available with a driver."
+   ],
+   [
+    "What are your service hours?",
+    "We operate 24 hours a day. Call or WhatsApp at any time to book."
+   ],
+   [
+    "How do I book?",
+    "Choose a vehicle on the site, then call or send a WhatsApp message to Sufyan Ramzan and the team. The enquiry forms open WhatsApp with your details ready to send.",
+    "/fleet",
+    "See our fleet"
+   ],
+   [
+    "Is fuel included in the price?",
+    "Fuel is not included unless the vehicle page says \"fuel included\" (for example the Range Rover and the limousines).",
+    "/rates",
+    "See rates"
+   ],
+   [
+    "Do you rent vehicles outside Lahore?",
+    "Yes. Many vehicles have a separate per-day rate outside Lahore, shown on the vehicle page and the Rates page. We also run trips to the northern areas.",
+    "/tours",
+    "See our tours"
+   ],
+   [
+    "Which vehicle is best for a group trip?",
+    "The Toyota Hiace Grand Cabin and the Toyota Coaster suit groups, and the Prado, Fortuner and Hilux suit families and rough roads.",
+    "/fleet",
+    "Browse the fleet"
+   ],
+   [
+    "How fast do you reply?",
+    "We are available 24 hours a day. Message us on WhatsApp and we will reply as soon as we can."
+   ],
+   [
+    "Are the prices final?",
+    "Rates are per day and can change with your dates and route. We confirm the final price when you book.",
+    "/rates",
+    "See rates"
+   ]
+  ]
+ },
+ "GOOGLE_RATING": "5.0",
+ "GOOGLE_REVIEW_COUNT": 197,
+ "OWNER": "Sufyan Ramzan",
+ "PHONES": [
+  {
+   "display": "0306 6097119",
+   "intl": "923066097119",
+   "label": "Main WhatsApp"
+  },
+  {
+   "display": "0322 4796128",
+   "intl": "923224796128"
+  }
+ ],
+ "RESPONSE_NOTE": "We are available 24 hours a day. Message us on WhatsApp and we will reply as soon as we can.",
+ "SITE": "https://pakrentacar.com.pk",
+ "SOCIAL": {
+  "facebook": "https://www.facebook.com/people/Pak-Rent-A-Car/61563564699219/",
+  "tiktok": "https://www.tiktok.com/@pakrentacartour",
+  "instagram": "https://www.instagram.com/pakrentacartours",
+  "youtube": ""
+ },
+ "cars": [
+  {
+   "slug": "bmw-i8",
+   "name": "BMW i8",
+   "type": "Sports",
+   "city": 150000,
+   "specs": [
+    [
+     "Seats",
+     "2+2"
+    ],
+    [
+     "Best for",
+     "Shoots & special days"
+    ]
+   ],
+   "blurb": "Hybrid supercar styling.",
+   "description": "A show-stopping hybrid sports car with scissor doors, for shoots, weddings and special days.",
+   "images": [
+    [
+     "/cars/bmw-i8.jpg",
+     "BMW i8 hybrid sports car for rent in Lahore"
+    ]
+   ]
+  },
+  {
+   "slug": "mercedes-g-wagon",
+   "name": "Mercedes G Wagon",
+   "type": "Luxury",
+   "featured": true,
+   "city": 150000,
+   "specs": [
+    [
+     "Seats",
+     "5"
+    ],
+    [
+     "Best for",
+     "Weddings & VIP events"
+    ]
+   ],
+   "blurb": "Iconic, head-turning luxury SUV.",
+   "description": "The G Wagon makes an entrance anywhere. Choose it for weddings, shoots and VIP occasions when you want the most striking car on the road.",
+   "images": [
+    [
+     "/cars/g-wagon.jpg",
+     "White Mercedes G Wagon for rent in Lahore"
+    ]
+   ]
+  },
+  {
+   "slug": "mercedes-s-class",
+   "name": "Mercedes S Class",
+   "type": "Luxury",
+   "featured": true,
+   "city": 120000,
+   "specs": [
+    [
+     "Seats",
+     "5"
+    ],
+    [
+     "Best for",
+     "Weddings & VIP guests"
+    ]
+   ],
+   "blurb": "Chauffeur-style luxury sedan.",
+   "description": "The S Class is the classic choice for the bride and groom, VIP guests and executive travel. A spacious rear cabin and an effortless ride.",
+   "images": [
+    [
+     "/cars/s-class.jpg",
+     "Black and white Mercedes S Class for rent in Lahore"
+    ]
+   ]
+  },
+  {
+   "slug": "range-rover",
+   "name": "Range Rover",
+   "type": "Luxury",
+   "featured": true,
+   "city": 110000,
+   "out": 130000,
+   "fuel": "included",
+   "specs": [
+    [
+     "Seats",
+     "5"
+    ],
+    [
+     "Best for",
+     "Weddings & executives"
+    ]
+   ],
+   "blurb": "Refined British luxury, fuel included.",
+   "description": "A Range Rover brings quiet, comfortable luxury to weddings, business travel and special days. The rate shown includes fuel.",
+   "images": [
+    [
+     "/cars/range-rover-2.jpg",
+     "White Range Rover for rent in Lahore"
+    ],
+    [
+     "/cars/range-rover-3.jpg",
+     "White Range Rover rear view"
+    ],
+    [
+     "/cars/range-rover.jpg",
+     "White Range Rover front view"
+    ]
+   ]
+  },
+  {
+   "slug": "limousine-white",
+   "name": "Limousine (White)",
+   "type": "Luxury",
+   "city": 90000,
+   "fuel": "included",
+   "specs": [
+    [
+     "Style",
+     "Stretch limousine"
+    ],
+    [
+     "Best for",
+     "Weddings & VIP events"
+    ]
+   ],
+   "blurb": "Statement stretch limo, fuel included.",
+   "description": "A white stretch limousine with a decorated roof canopy and ambient lighting. Arrive in style at weddings and VIP occasions. The rate includes fuel.",
+   "images": [
+    [
+     "/cars/limousine-white.jpg",
+     "White stretch limousine for rent in Lahore"
+    ]
+   ]
+  },
+  {
+   "slug": "limousine-black",
+   "name": "Limousine (Black)",
+   "type": "Luxury",
+   "city": 80000,
+   "fuel": "included",
+   "specs": [
+    [
+     "Style",
+     "Stretch limousine"
+    ],
+    [
+     "Best for",
+     "Weddings & VIP events"
+    ]
+   ],
+   "blurb": "Black stretch limo, fuel included.",
+   "description": "A classic black stretch limousine for weddings and VIP occasions. The rate includes fuel.",
+   "images": [
+    [
+     "/cars/limousine-black.jpg",
+     "Black stretch limousine for rent in Lahore"
+    ]
+   ]
+  },
+  {
+   "slug": "toyota-land-cruiser-lc300",
+   "name": "Toyota Land Cruiser V8 (LC 300)",
+   "type": "SUV",
+   "featured": true,
+   "tour": true,
+   "city": 35000,
+   "out": 40000,
+   "specs": [
+    [
+     "Seats",
+     "7"
+    ],
+    [
+     "Best for",
+     "VIP & long trips"
+    ]
+   ],
+   "blurb": "The latest Land Cruiser flagship.",
+   "description": "The newest Land Cruiser is the first choice for VIP guests, delegations and long-distance travel. Plenty of space, a smooth ride and unmatched road presence.",
+   "images": [
+    [
+     "/cars/land-cruiser-lc300.jpg",
+     "Black Toyota Land Cruiser LC 300 for rent in Lahore"
+    ]
+   ]
+  },
+  {
+   "slug": "mercedes-c-class",
+   "name": "Mercedes C Class",
+   "type": "Luxury",
+   "city": 30000,
+   "out": 40000,
+   "specs": [
+    [
+     "Seats",
+     "5"
+    ],
+    [
+     "Best for",
+     "Business & weddings"
+    ]
+   ],
+   "blurb": "Elegant executive sedan.",
+   "description": "A polished, comfortable sedan for business meetings, weddings and special occasions.",
+   "images": [
+    [
+     "/cars/c-class.jpg",
+     "White Mercedes C Class for rent in Lahore"
+    ]
+   ]
+  },
+  {
+   "slug": "audi-a6",
+   "name": "Audi A6",
+   "type": "Luxury",
+   "city": 30000,
+   "out": 35000,
+   "specs": [
+    [
+     "Seats",
+     "5"
+    ],
+    [
+     "Best for",
+     "Business & events"
+    ]
+   ],
+   "blurb": "Sophisticated executive sedan.",
+   "description": "The Audi A6 is a refined, comfortable sedan for business travel, weddings and events.",
+   "images": [
+    [
+     "/cars/audi-a6-2.jpg",
+     "Black Audi A6 decorated for a wedding in Lahore"
+    ],
+    [
+     "/cars/audi-a6.jpg",
+     "White Audi A6 for rent in Lahore"
+    ]
+   ]
+  },
+  {
+   "slug": "toyota-land-cruiser-lc200",
+   "name": "Toyota Land Cruiser V8 (LC 200)",
+   "type": "SUV",
+   "city": 30000,
+   "specs": [
+    [
+     "Seats",
+     "7 / 8"
+    ],
+    [
+     "Best for",
+     "VIP & long trips"
+    ]
+   ],
+   "blurb": "The proven V8 Land Cruiser.",
+   "description": "The classic V8 Land Cruiser is powerful, roomy and built for long journeys on any road.",
+   "images": [
+    [
+     "/cars/land-cruiser-lc200-2.jpg",
+     "Black Toyota Land Cruiser V8 LC 200 for rent in Lahore"
+    ],
+    [
+     "/cars/land-cruiser-lc200.jpg",
+     "Black Toyota Land Cruiser LC 200 front view"
+    ]
+   ]
+  },
+  {
+   "slug": "toyota-coaster-saloon-5c",
+   "name": "Toyota Coaster Saloon (5C)",
+   "type": "Vans & Coasters",
+   "tour": true,
+   "city": 25000,
+   "specs": [
+    [
+     "Seats",
+     "28 (22 fixed reclining + 6 folding, excl. driver)"
+    ],
+    [
+     "Type",
+     "Coaster bus"
+    ],
+    [
+     "Best for",
+     "Large groups & tours"
+    ]
+   ],
+   "blurb": "28-seat Coaster for big groups.",
+   "description": "The Toyota Coaster 5C seats 28 passengers: 22 fixed reclining seats plus 6 folding seats (excluding the driver), with a roof rack for luggage. Ideal for wedding parties, family tours, school trips and journeys to the northern areas.",
+   "images": [
+    [
+     "/cars/coaster.jpg",
+     "Toyota Coaster Saloon 5C for rent in Lahore"
+    ]
+   ]
+  },
+  {
+   "slug": "toyota-land-cruiser-prado",
+   "name": "Toyota Land Cruiser Prado",
+   "type": "SUV",
+   "featured": true,
+   "tour": true,
+   "city": 18000,
+   "out": 20000,
+   "specs": [
+    [
+     "Seats",
+     "7"
+    ],
+    [
+     "Best for",
+     "Family trips & weddings"
+    ]
+   ],
+   "blurb": "Comfortable 4x4 SUV for family and events.",
+   "description": "The Prado is comfortable, capable and spacious: a favourite for family trips, weddings and business use, in the city or on the motorway.",
+   "images": [
+    [
+     "/cars/prado-2.jpg",
+     "Black Toyota Land Cruiser Prado for rent in Lahore"
+    ],
+    [
+     "/cars/prado.jpg",
+     "Black Toyota Land Cruiser Prado front view"
+    ]
+   ]
+  },
+  {
+   "slug": "toyota-coaster-saloon-4c",
+   "name": "Toyota Coaster Saloon (4C)",
+   "type": "Vans & Coasters",
+   "tour": true,
+   "city": 18000,
+   "specs": [
+    [
+     "Seats",
+     "26 (21 fixed reclining + 5 folding, excl. driver)"
+    ],
+    [
+     "Type",
+     "Coaster bus"
+    ],
+    [
+     "Best for",
+     "Large groups & tours"
+    ]
+   ],
+   "blurb": "26-seat Coaster for big groups.",
+   "description": "The Toyota Coaster 4C seats 26 passengers: 21 fixed reclining seats plus 5 folding seats (excluding the driver). A comfortable choice for wedding parties, family tours, school trips and journeys to the northern areas.",
+   "images": [
+    [
+     "/cars/coaster-4c.jpg",
+     "Toyota Coaster Saloon 4C for rent in Lahore"
+    ]
+   ]
+  },
+  {
+   "slug": "haval-suv",
+   "name": "Haval SUV",
+   "type": "SUV",
+   "tour": true,
+   "city": 14000,
+   "out": 18000,
+   "specs": [
+    [
+     "Type",
+     "SUV"
+    ],
+    [
+     "Best for",
+     "City & family trips"
+    ]
+   ],
+   "blurb": "Modern, comfortable SUV.",
+   "description": "The Haval is a modern, comfortable SUV for city travel, family trips and business use. Available with a driver in Lahore and for trips outside the city.",
+   "images": [
+    [
+     "/cars/haval.jpg",
+     "Black Haval SUV for rent in Lahore"
+    ]
+   ]
+  },
+  {
+   "slug": "toyota-fortuner-legender",
+   "name": "Toyota Fortuner Legender",
+   "type": "SUV",
+   "featured": true,
+   "tour": true,
+   "city": 14000,
+   "out": 16000,
+   "specs": [
+    [
+     "Seats",
+     "7"
+    ],
+    [
+     "Best for",
+     "Family & group travel"
+    ]
+   ],
+   "blurb": "Sporty 7-seater at a smart price.",
+   "description": "The Fortuner Legender pairs a sporty look with a spacious cabin and an easy drive. A great-value SUV for family holidays, group travel and events.",
+   "images": [
+    [
+     "/cars/fortuner.jpg",
+     "Black Toyota Fortuner Legender for rent in Lahore"
+    ],
+    [
+     "/cars/fortuner-wedding.jpg",
+     "Black Toyota Fortuner Legender decorated with roses for a wedding in Lahore"
+    ]
+   ]
+  },
+  {
+   "slug": "toyota-hilux-revo",
+   "name": "Toyota Hilux Revo",
+   "type": "Pickup",
+   "tour": true,
+   "city": 14000,
+   "out": 16000,
+   "specs": [
+    [
+     "Seats",
+     "5"
+    ],
+    [
+     "Best for",
+     "Rough roads & northern trips"
+    ]
+   ],
+   "blurb": "Tough double-cab pickup.",
+   "description": "The Hilux is built for rough roads and long days. A strong choice for northern areas and any trip where you need a rugged, dependable vehicle.",
+   "images": [
+    [
+     "/cars/hilux-revo.jpg",
+     "Black Toyota Hilux Revo for rent in Lahore"
+    ]
+   ]
+  },
+  {
+   "slug": "toyota-hiace-grand-cabin",
+   "name": "Toyota Hiace Grand Cabin",
+   "type": "Vans & Coasters",
+   "tour": true,
+   "city": 13000,
+   "specs": [
+    [
+     "Type",
+     "Passenger van"
+    ],
+    [
+     "Best for",
+     "Tours & northern areas"
+    ]
+   ],
+   "blurb": "Roomy high-roof van for group tours.",
+   "description": "The Grand Cabin is the favourite for group tours and trips to the northern areas. A high roof, a roof rack for luggage and room for the whole group.",
+   "images": [
+    [
+     "/cars/hiace-grand-cabin.jpg",
+     "Silver Toyota Hiace Grand Cabin for rent in Lahore"
+    ],
+    [
+     "/cars/hiace-grand-cabin-2.jpg",
+     "Toyota Hiace Grand Cabin with roof rack for northern tours"
+    ]
+   ]
+  },
+  {
+   "slug": "daihatsu-copen-2-seater",
+   "name": "Daihatsu Copen (2-seater convertible)",
+   "type": "Sports",
+   "city": 10000,
+   "specs": [
+    [
+     "Seats",
+     "2"
+    ],
+    [
+     "Body",
+     "Convertible"
+    ]
+   ],
+   "blurb": "Fun 2-seater convertible.",
+   "description": "A compact open-top two-seater that turns heads. Perfect for shoots, photo sessions and a fun day out.",
+   "images": [
+    [
+     "/cars/copen.jpg",
+     "White Daihatsu Copen convertible for rent in Lahore"
+    ]
+   ]
+  },
+  {
+   "slug": "honda-civic-11th-generation",
+   "name": "Honda Civic (11th generation)",
+   "type": "Sedan",
+   "city": 10000,
+   "specs": [
+    [
+     "Seats",
+     "5"
+    ],
+    [
+     "Best for",
+     "City & business"
+    ]
+   ],
+   "blurb": "The latest-generation Civic.",
+   "description": "The 11th-generation Honda Civic is a modern, comfortable sedan for city travel, business meetings and weekend trips.",
+   "images": [
+    [
+     "/cars/honda-civic-11th-gen.jpg",
+     "White Honda Civic 11th generation for rent in Lahore"
+    ]
+   ]
+  },
+  {
+   "slug": "honda-civic-x",
+   "name": "Honda Civic X (10th generation)",
+   "type": "Sedan",
+   "city": 9000,
+   "specs": [
+    [
+     "Seats",
+     "5"
+    ],
+    [
+     "Best for",
+     "City, business & weddings"
+    ]
+   ],
+   "blurb": "Sporty 10th-generation Civic.",
+   "description": "The 10th-generation Honda Civic (Civic X) is a stylish, comfortable sedan for city travel, business meetings and weddings. It is a popular choice for the bride and groom when decorated for the big day.",
+   "images": [
+    [
+     "/cars/honda-civic-x.jpg",
+     "White Honda Civic X 10th generation decorated with flowers for a wedding in Lahore"
+    ]
+   ]
+  },
+  {
+   "slug": "honda-brv",
+   "name": "Honda BR-V",
+   "type": "SUV",
+   "city": 8500,
+   "specs": [
+    [
+     "Seats",
+     "7"
+    ],
+    [
+     "Best for",
+     "Family trips"
+    ]
+   ],
+   "blurb": "Affordable 7-seater for the family.",
+   "description": "A practical, comfortable 7-seater with room for the whole family and their luggage. A budget-friendly way to travel as a group.",
+   "images": [
+    [
+     "/cars/honda-brv.jpg",
+     "Grey Honda BR-V for rent in Lahore"
+    ]
+   ]
+  },
+  {
+   "slug": "toyota-corolla-altis-grande",
+   "name": "Toyota Corolla Altis Grande",
+   "type": "Sedan",
+   "city": 8000,
+   "cityMax": 9000,
+   "specs": [
+    [
+     "Seats",
+     "5"
+    ],
+    [
+     "Best for",
+     "Everyday travel"
+    ]
+   ],
+   "blurb": "Reliable, spacious sedan.",
+   "description": "A dependable sedan with a roomy cabin and low running costs. A good all-rounder for families, office use and everyday travel.",
+   "images": [
+    [
+     "/cars/corolla-altis-grande.jpg",
+     "White Toyota Corolla Altis Grande for rent in Lahore"
+    ]
+   ]
+  },
+  {
+   "slug": "toyota-yaris",
+   "name": "Toyota Yaris",
+   "type": "Sedan",
+   "city": 5000,
+   "cityMax": 7000,
+   "specs": [
+    [
+     "Seats",
+     "5"
+    ],
+    [
+     "Best for",
+     "City use & budget trips"
+    ]
+   ],
+   "blurb": "The budget-friendly choice.",
+   "description": "Compact, easy to drive and easy on the budget. A smart pick for city errands, airport runs and short trips.",
+   "images": [
+    [
+     "/cars/toyota-yaris.jpg",
+     "White Toyota Yaris for rent in Lahore"
+    ]
+   ]
+  }
+ ],
+ "reviews": [
+  {
+   "name": "Yasir A.",
+   "text": "Absolutely outstanding service! I came from the UK and rented a car from them during my stay, and honestly the whole experience was amazing. They even provided airport pick-up and drop-off which made everything so easy and comfortable for me. The car was clean, reliable, and in excellent condition. Their customer service was professional, friendly, and very helpful throughout. I really enjoyed their service and would highly recommend them to everyone looking for a trustworthy car rental company. Thank you again for the great experience!"
+  },
+  {
+   "name": "Zahid J.",
+   "text": "I had a fantastic experience with Pak Rent a Car in Lahore. They provide a wide selection of cars at very reasonable prices. The driver was not only friendly but also professional, making my trip smooth and enjoyable."
+  },
+  {
+   "name": "Bilal K.",
+   "text": "I have used many car rental companies in Lahore for the past few years - Pak rent a car are no doubt one of the best. Their booking process is very simple and efficient. Their cars are nice, clean and well maintained."
+  },
+  {
+   "name": "Malik Ghulam M.",
+   "text": "Best cars with best services for all rages of cars, booked my Prado, 5 AC Saloon coasters with 5 latest model civic. Must recommend the Sufyan Bhai for services again."
+  },
+  {
+   "name": "Madiha K.",
+   "text": "Great experience! Car was clean, comfortable and in perfect condition. Service was smooth and hassle-free. Highly recommend."
+  },
+  {
+   "name": "Umayr M.",
+   "text": "Very professional service. We have been using this company for many years now and always had a positive experience. I would recommend to everyone."
+  },
+  {
+   "name": "Aziz U.",
+   "text": "Great service. Clean car . New cars. Very knowledgeable driver. Definitely recommend to friends and family."
+  },
+  {
+   "name": "Hamz L.",
+   "text": "Neat and clean vehicles with professional drivers and Reasonable Price"
+  },
+  {
+   "name": "Mouzam S.",
+   "text": "Excellent service and very friendly staff. Highly recommend i really enjoyed my experience and will definitely visit again."
+  },
+  {
+   "name": "Muhammad A.",
+   "text": "Looks built for luxury, drives built for the world. The legendary Land Cruiser.",
+   "car": "Land Cruiser"
+  },
+  {
+   "name": "Xernish S.",
+   "text": "Excellent services provided by them, They are available exact on the time, Well mannered staff"
+  },
+  {
+   "name": "Muhammad J.",
+   "text": "Response time is very good brand new cars recommend"
+  }
+ ]
+}
